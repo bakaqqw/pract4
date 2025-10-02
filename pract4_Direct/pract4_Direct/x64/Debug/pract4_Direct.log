@@ -1,0 +1,3 @@
+﻿  pract4.cpp
+C:\Users\st310-04\Desktop\Удилов Илья\pract4_Direct\pract4_Direct\pract4.cpp(27,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  pract4_Direct.vcxproj -> C:\Users\st310-04\Desktop\Удилов Илья\pract4_Direct\x64\Debug\pract4_Direct.exe
